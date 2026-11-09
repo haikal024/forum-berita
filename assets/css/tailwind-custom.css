@@ -1,9 +1,0 @@
-/* Tailwind custom overrides (kept minimal). Use Tailwind utility classes in templates. */
-/* Add any small project-specific tweaks here. */
-
-/* Example: limit content width for container class used in templates */
-.container {
-  max-width: 1100px;
-  margin-left: auto;
-  margin-right: auto;
-}
